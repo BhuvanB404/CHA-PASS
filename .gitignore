@@ -1,1 +1,5 @@
 build/
+build_pass
+build_pass.debug
+test/*.ll
+.cob/
